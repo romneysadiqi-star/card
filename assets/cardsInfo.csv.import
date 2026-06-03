@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://c7g68hw1gt5ae"
+
+[deps]
+
+files=["res://assets/cardsInfo.index.translation", "res://assets/cardsInfo.base.translation", "res://assets/cardsInfo.base.translation", "res://assets/cardsInfo.base.translation", "res://assets/cardsInfo.base.translation", "res://assets/cardsInfo.base.translation", "res://assets/cardsInfo.base.translation", "res://assets/cardsInfo.site.translation", "res://assets/cardsInfo.npc.translation", "res://assets/cardsInfo.food_HP.translation"]
+
+source_file="res://assets/cardsInfo.csv"
+dest_files=["res://assets/cardsInfo.index.translation", "res://assets/cardsInfo.base.translation", "res://assets/cardsInfo.base.translation", "res://assets/cardsInfo.base.translation", "res://assets/cardsInfo.base.translation", "res://assets/cardsInfo.base.translation", "res://assets/cardsInfo.base.translation", "res://assets/cardsInfo.site.translation", "res://assets/cardsInfo.npc.translation", "res://assets/cardsInfo.food_HP.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true
