@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://bro7r5g7537b2"]
+
+[ext_resource type="PackedScene" uid="uid://dienvxmlgddlf" path="res://scenes/main/CardBackground.tscn" id="1_h0t5f"]
+
+[node name="Deck" type="Panel" unique_id=1727221460]
+offset_right = 1650.0
+offset_bottom = 360.0
+
+[node name="CardDeck" type="Control" parent="." unique_id=497374672]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="ScrollContainer" type="ScrollContainer" parent="." unique_id=123963516]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="ScrollContainer" unique_id=610861472]
+layout_mode = 2
+
+[node name="CardBackground" parent="ScrollContainer/HBoxContainer" unique_id=1596629143 instance=ExtResource("1_h0t5f")]
+layout_mode = 2
